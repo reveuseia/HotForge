@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "HotWheelsApp",
+    "slug": "hotwheelsapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "sdkVersion": "51.0.0",
+    "assetBundlePatterns": ["/*"]
+  }
+}
